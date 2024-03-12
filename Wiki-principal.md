@@ -1,1 +1,0 @@
-# • ChatBot usando o modelo LLAMA2 da Meta• <img src="https://imgs.search.brave.com/KJLxhBKGqTUrn_MSoUvwy95woJLMNhnCQvKOawxuifQ/rs:fit:860:0:0/g:ce/aHR0cHM6Ly9sb2dv/ZG93bmxvYWQub3Jn/L3dwLWNvbnRlbnQv/dXBsb2Fkcy8yMDIx/LzEwL21ldGEtbG9n/by5wbmc">
